@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "a82bcc8db0883cdd",
+        "id": "f3060356a234d7e3",
         "type": "tabs",
-        "dimension": 17.961783439490446,
+        "dimension": 28.424657534246577,
         "children": [
           {
-            "id": "0f000ca7a6895010",
+            "id": "188b5d1450530051",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "底软学习笔记/26.11.22-11.27学习笔记.md",
+                "file": "底软学习笔记/26.11.28-12.xx学习笔记.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -26,36 +26,25 @@
         ]
       },
       {
-        "id": "1115cf545d4438b1",
+        "id": "b260a8dbeee73e70",
         "type": "tabs",
-        "dimension": 82.03821656050955,
+        "dimension": 71.57534246575342,
         "children": [
           {
-            "id": "5c0f609ab59e3237",
+            "id": "a7a50475b0eaadcf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "底软学习笔记/26.11.22-11.27学习笔记.md",
+                "file": "底软学习笔记/26.11.28-12.xx学习笔记.md",
                 "mode": "source",
-                "source": true
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "26.11.22-11.27学习笔记"
-            }
-          },
-          {
-            "id": "a4d61f3f1c418af6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "底软学习笔记/底软学习任务记录.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "底软学习任务记录"
+              "title": "26.11.28-12.xx学习笔记"
             }
           }
         ]
@@ -193,11 +182,11 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 399.9000244140625,
+    "width": 285.6907958984375,
     "collapsed": true
   },
   "left-ribbon": {
@@ -209,28 +198,32 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "5c0f609ab59e3237",
+  "active": "a7a50475b0eaadcf",
   "lastOpenFiles": [
-    "底软学习笔记/26.11.14-11.21学习笔记.md",
-    "底软学习笔记/26.11.22-11.27学习笔记.md",
+    "底软学习笔记/底软学习任务记录.md",
+    "底软学习笔记/26.11.28-12.xx学习笔记.md",
+    "底软学习笔记/笔记图片/Pasted image 20261224220614.png",
+    "底软学习笔记/笔记图片/Pasted image 20261225225935.png",
+    "README.md",
+    "底软学习笔记/笔记图片/Pasted image 20261224222054.png",
+    "底软学习笔记/笔记图片/Pasted image 20261224222635.png",
+    "底软学习笔记/笔记图片/Pasted image 20261225225908.png",
+    "底软学习笔记/笔记图片/updat函数调用流程.png",
+    "底软学习笔记/培训要求.md",
     "Pasted image 20261128233951.png",
     "Pasted image 20261128233934.png",
+    "Excalidraw/Drawing 2026-12-07 21.22.35.excalidraw.md",
+    "底软学习笔记/26.11.22-11.27学习笔记.md",
+    "Excalidraw",
+    "底软学习笔记/26.11.14-11.21学习笔记.md",
     "底软学习笔记/1-启动的基础概念学习要求.md",
-    "底软学习笔记/培训要求.md",
-    "底软学习笔记/底软学习任务记录.md",
     "底软学习笔记/笔记图片/3.png",
     "底软学习笔记/笔记图片/2.png",
-    "底软学习笔记/笔记图片/1.png",
     "底软学习笔记/其他学习笔记.md",
-    "README.md",
-    "底软学习笔记/笔记图片/Pasted image 20261120230056.png",
-    "底软学习笔记/笔记图片/Pasted image 20261120225812.png",
-    "底软学习笔记/笔记图片/Pasted image 20261119224901.png",
-    "底软学习笔记/笔记图片/4.jpg",
-    "底软学习笔记/笔记图片/5.png",
     "第一周学习/第一次教学.md",
     "底软学习笔记/笔记图片",
     "第一周学习/新建文件夹",
